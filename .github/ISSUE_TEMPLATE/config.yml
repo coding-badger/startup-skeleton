@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Supabase documentation
+    url: https://supabase.com/docs
+    about: Supabase Auth, database, local development, and CLI references.
+  - name: Polar documentation
+    url: https://polar.sh/docs
+    about: Polar checkout, customer portal, webhooks, and customer state references.
+  - name: Vercel documentation
+    url: https://vercel.com/docs
+    about: Vercel deployments and environment variable references.

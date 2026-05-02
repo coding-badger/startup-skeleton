@@ -1,0 +1,45 @@
+name: Bug report
+description: Report a reproducible problem in the startup skeleton.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: List exact steps, commands, routes, or environment assumptions.
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification output
+      description: Paste relevant output from npm run verify, npm run test:e2e, or other focused checks.
+      render: shell
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Auth
+        - Billing
+        - Database
+        - Deployment
+        - Frontend shell
+        - Tooling/docs
+    validations:
+      required: true

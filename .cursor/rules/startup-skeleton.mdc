@@ -1,0 +1,28 @@
+---
+description: Startup Skeleton engineering rules
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# Startup Skeleton Rules
+
+Keep this repository product-neutral. Add product-specific behavior as a separate layer, not inside the reusable foundation.
+
+Update `README.md` and `project.md` after meaningful setup, architecture, workflow, auth, billing, database, or deployment changes.
+
+Use the established stack:
+
+- Next.js App Router and Tailwind for the app shell.
+- Supabase Auth, Postgres, migrations, and RLS for data and identity.
+- Vercel for deployment.
+- Polar for checkout, portal, webhooks, and customer state.
+
+Verification expectations:
+
+- Run `npm run verify` before claiming code is complete.
+- Run `npm run test:e2e` after changing public/auth route behavior.
+- Run `npm run auth:check` after changing auth, app URL, or Supabase URL configuration.
+- Run `npm run db:types` after local Supabase schema changes.
+
+Do not commit real secrets or `.env.local`.

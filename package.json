@@ -1,0 +1,59 @@
+{
+  "name": "startup-skeleton",
+  "version": "1.0.0",
+  "description": "A reusable full-stack startup foundation built with Next.js, Tailwind CSS, Supabase, Vercel, and Polar.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest",
+    "test:run": "vitest --run",
+    "test:e2e": "playwright test",
+    "verify": "npm run lint && npm run test:run && npm run build",
+    "auth:check": "node scripts/check-auth-setup.mjs",
+    "db:types": "supabase gen types typescript --local --schema public > src/types/database.ts",
+    "db:types:linked": "supabase gen types typescript --linked --schema public > src/types/database.ts"
+  },
+  "keywords": [
+    "startup",
+    "nextjs",
+    "supabase",
+    "polar",
+    "vercel"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25",
+    "npm": ">=11"
+  },
+  "dependencies": {
+    "@polar-sh/nextjs": "^0.9.5",
+    "@polar-sh/sdk": "^0.47.1",
+    "@supabase/ssr": "^0.10.2",
+    "@supabase/supabase-js": "^2.105.1",
+    "lucide-react": "^1.14.0",
+    "next": "^16.2.4",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "zod": "^4.4.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@tailwindcss/postcss": "^4.2.4",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.4",
+    "jsdom": "^29.1.1",
+    "supabase": "^2.98.0",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  }
+}

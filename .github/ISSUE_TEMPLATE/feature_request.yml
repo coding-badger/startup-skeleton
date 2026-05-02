@@ -1,0 +1,31 @@
+name: Feature request
+description: Propose a reusable skeleton improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the reusable capability this should add.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Note stack, product-neutrality, auth, billing, deployment, or database constraints.
+    validations:
+      required: false
+  - type: checkboxes
+    id: standards
+    attributes:
+      label: Skeleton standards
+      options:
+        - label: This remains product-neutral.
+          required: true
+        - label: README.md and project.md should be updated if implemented.
+          required: true
+        - label: Verification commands should be listed in the implementation.
+          required: true
